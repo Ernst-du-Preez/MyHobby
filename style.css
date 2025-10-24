@@ -1,0 +1,101 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+header.page-header {
+  background-color: #1e3d59;
+  color: white;
+  text-align: center;
+  padding: 1.5em 0;
+}
+
+h1, h2 {
+  color: #1e3d59;
+}
+
+figure {
+  text-align: center;
+  margin: 20px auto;
+}
+
+figure img {
+  width: 60%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+figcaption {
+  font-style: italic;
+  margin-top: 0.5em;
+}
+
+article.hobby {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+  list-style-type: none;
+  text-align: center;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: #1e3d59;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+aside {
+  background-color: #dfe6e9;
+  padding: 15px;
+  margin: 20px auto;
+  max-width: 800px;
+  border-left: 5px solid #1e3d59;
+  border-radius: 5px;
+}
+
+/* Section: Why I Love Rugby */
+section.my-love {
+  background-color: #eaf4ea;
+  border-left: 6px solid #2e8b57;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+section.my-love h2 {
+  color: #2e8b57;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+section.my-love p {
+  text-align: center;
+  font-size: 1.1em;
+  color: #333;
+  line-height: 1.7;
+}
+
